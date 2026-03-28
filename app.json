@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Anxiety Bookshelf",
+    "slug": "anxiety-bookshelf",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#8B5E3C"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.anxietybookshelf.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#8B5E3C"
+      },
+      "package": "com.anxietybookshelf.app"
+    },
+    "plugins": [
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Allow Anxiety Bookshelf to access motion sensors to detect shaking."
+        }
+      ]
+    ]
+  }
+}
